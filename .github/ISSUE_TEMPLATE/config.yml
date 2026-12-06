@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Apex Root LLC Support & Inquiries
+    url: https://apex-root.com/contact/
+    about: Reach out directly for project inquiries, architecture audits, or support
+  - name: Security Vulnerability Disclosure
+    url: mailto:ds@apex-root.com
+    about: Privately report security vulnerabilities (do not file public issues)

@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a reproducible issue or unexpected behavior
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. Please provide clear reproduction steps.
+        For security vulnerabilities, do **not** open a public issue — email **ds@apex-root.com** instead.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A concise description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Run '...'
+        3. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, browser/runtime version, or deployment environment.
+      placeholder: "macOS / Node 22 / Chrome 130"
+    validations:
+      required: false
